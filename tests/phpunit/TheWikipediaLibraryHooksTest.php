@@ -102,7 +102,6 @@ class TheWikipediaLibraryHooksTest extends MediaWikiIntegrationTestCase {
 			->disableArgumentCloning()
 			->disallowMockingUnknownTypes()
 			->onlyMethods( [ 'getGlobalPreferencesValues' ] )
-			->setMockClassName( 'GlobalPreferencesFactory' )
 			->getMock();
 
 		$theWikipediaLibraryHooks = $this->newHooks();
