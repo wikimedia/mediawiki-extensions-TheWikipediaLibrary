@@ -2,10 +2,12 @@
 	"@metadata": {
 		"authors": [
 			"Tacsipacsi",
-			"Tgr"
+			"Tgr",
+			"Dj"
 		]
 	},
-	"thewikipedialibrary-desc": "A szerkesztők értesítése a Wikimédia Könyvtárhoz való hozzáférésre jogosulttá válásukról, amikor átlépik a szerkesztésszám- és fiókkorhatárt",
-	"notification-header-twl-eligiblity": "Gratulálunk! Jogosulttá váltál A Wikipédia Könyvtárhoz való hozzáférésre.",
-	"notification-body-twl-eligiblity": "Kattints ide a megbízható források széles köréhez való ingyenes hozzáféréshez."
+	"thewikipedialibrary-desc": "A szerkesztők értesítése a Wikimédia-könyvtárhoz való hozzáférésre jogosulttá válásukról, amikor átlépik a szerkesztésszám- és fiókkorhatárt",
+	"notification-header-twl-eligiblity": "Gratulálunk! Jogosulttá váltál A Wikipédia-könyvtárhoz való hozzáférésre.",
+	"notification-body-twl-eligiblity": "Kattints ide a megbízható források széles köréhez való ingyenes hozzáféréshez.",
+	"notification-twl-eligiblity-secondarylink-text": "A Wikipédia-könyvtár"
 }
